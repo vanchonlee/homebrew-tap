@@ -2056,5 +2056,60 @@ a { color: LinkText; }
                        sparkle:edSignature="kSiPbnEAB1MtyCLSxe9Nf0VMfC+3JRWokTPhpvw7ponuLYIPIHE64h7bkuUrp3hUVpVkrlOXeTdH4bcKC71hAw=="
                        length="59734816" />
         </item>
+        <item>
+            <title>Version 2.0.0</title>
+            <pubDate>Sat, 05 Dec 2026 16:16:59 +0700</pubDate>
+            <sparkle:version>202612051607</sparkle:version>
+            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>https://krust.io/docs/changelog/</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<style>
+:root { color-scheme: light dark; }
+body { font: -apple-system-body; margin: 0; padding: 4px 6px; }
+p { margin: 0 0 10px; }
+.note { padding: 8px 10px; border-radius: 6px; background: rgba(255, 196, 0, 0.16); }
+h2 { font: -apple-system-headline; margin: 14px 0 4px; }
+h2:first-of-type { margin-top: 4px; }
+ul { margin: 0 0 0 1.2em; padding: 0; }
+li { margin: 4px 0; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
+a { color: LinkText; }
+.more { margin-top: 14px; }
+</style>
+</head>
+<body>
+<h2>Claude Code widgets</h2>
+<ul>
+  <li>Claude Code can now show what it finds: it writes a small page and Krust displays it live, as a floating panel or as a tile on the new <strong>Widgets</strong> board in the sidebar.</li>
+  <li>A widget reads Prometheus, Kubernetes lists and the session&#x27;s read-only tools through Krust. It has no network access of its own and cannot write to the cluster.</li>
+  <li>Widgets are kept per cluster, reload when Claude edits them, and open again with the next session. You or Claude can move and resize them.</li>
+  <li>Give one widget, or a group of them, its own page in the sidebar. A page also opens in the split pane, beside another view.</li>
+  <li>Copy a widget from another cluster. The copy stays closed until Claude Code has adapted it to the cluster it is now in.</li>
+</ul>
+<h2>Credentials and data plugins</h2>
+<ul>
+  <li><strong>Settings &gt; Credentials</strong> keeps usernames, passwords and tokens in the Keychain under an ID you pick. Claude sees only the IDs, and Krust asks you the first time a credential is used with an address.</li>
+  <li>New <strong>Redis</strong>, <strong>Postgres</strong> and <strong>MongoDB</strong> plugins let Claude Code and widgets read a database in the cluster or outside it. Krust opens the connection itself, as you, so no port forward is needed. Postgres is read-only, and the plugin&#x27;s policy decides which Redis and MongoDB commands run without asking.</li>
+  <li>The HTTP request tool reaches a Service inside the cluster by its name, and sends a read again when its connection closes before an answer.</li>
+</ul>
+<h2>Port forwards and Local Routing</h2>
+<ul>
+  <li>Full <code>&lt;service&gt;.&lt;namespace&gt;.svc.cluster.local</code> names now resolve while a VPN such as Cloudflare WARP or Zscaler handles DNS, after the optional last setup step. <strong>Settings &gt; Local Routing &gt; Cluster Names in Every App</strong> turns it on later.</li>
+  <li>A port forward no longer ends requests in flight when a new connection arrives while it is checking that its session is alive.</li>
+</ul>
+<p class="more"><a href="https://krust.io/docs/changelog/">Full release notes</a></p>
+</body></html>
+            ]]></description>
+            <enclosure url="https://github.com/vanchonlee/homebrew-tap/releases/download/v2.0.0/krust-2.0.0.dmg"
+                       type="application/octet-stream"
+                       sparkle:edSignature="mBlcAql+e4XWqNXD9r6kGvwaTGfqKFAaQFrsK0AD0a+l9KIO9b0taKJMbz/ZKlNxryKSLm+S+6eXuQwNgXTpAw=="
+                       length="62132318" />
+        </item>
     </channel>
 </rss>
