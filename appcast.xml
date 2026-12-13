@@ -2111,5 +2111,69 @@ a { color: LinkText; }
                        sparkle:edSignature="mBlcAql+e4XWqNXD9r6kGvwaTGfqKFAaQFrsK0AD0a+l9KIO9b0taKJMbz/ZKlNxryKSLm+S+6eXuQwNgXTpAw=="
                        length="62132318" />
         </item>
+        <item>
+            <title>Version 2.1.0</title>
+            <pubDate>Sun, 13 Dec 2026 17:27:55 +0700</pubDate>
+            <sparkle:version>202612131717</sparkle:version>
+            <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>https://krust.io/docs/changelog/</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<style>
+:root { color-scheme: light dark; }
+body { font: -apple-system-body; margin: 0; padding: 4px 6px; }
+p { margin: 0 0 10px; }
+.note { padding: 8px 10px; border-radius: 6px; background: rgba(255, 196, 0, 0.16); }
+h2 { font: -apple-system-headline; margin: 14px 0 4px; }
+h2:first-of-type { margin-top: 4px; }
+ul { margin: 0 0 0 1.2em; padding: 0; }
+li { margin: 4px 0; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
+a { color: LinkText; }
+.more { margin-top: 14px; }
+</style>
+</head>
+<body>
+<p class="note">Local Routing now runs on a small helper instead of a network extension. Krust removes the old proxy configuration when it starts; <strong>Settings &gt; Local Routing</strong> says how to remove the old extension in System Settings.</p>
+<h2>Widget Store</h2>
+<ul>
+  <li>The new <strong>Widget Store</strong> in the sidebar installs ready-made widgets from a library, a folder of widgets on this Mac. Krust installs one itself; no Claude Code session is needed.</li>
+  <li>A widget from the Store may call only what its <code>widget.json</code> lists, and asks for its values, such as a connection or a namespace, when you install it.</li>
+  <li>An empty widgets page offers widgets from the Store and prompts to start from.</li>
+  <li>A closed widget shows its last picture on its tile, and a widget that stays off screen is unloaded.</li>
+</ul>
+<h2>More to read from</h2>
+<ul>
+  <li>New <strong>ClickHouse</strong>, <strong>MySQL</strong>, <strong>Kafka</strong>, <strong>Prometheus</strong>, <strong>Google Cloud</strong> and <strong>HTTP API</strong> plugins let Claude Code and widgets read those systems through a connection you save in Krust.</li>
+  <li>Redis connections can read pub/sub messages.</li>
+  <li>MySQL connections are read-only, and Krust asks before a statement that could run hidden code.</li>
+</ul>
+<h2>Prometheus</h2>
+<ul>
+  <li>A Prometheus connection now names the clusters whose charts read it, in <strong>Settings &gt; Plugins &gt; Prometheus</strong>. <strong>Settings &gt; Observability</strong> only shows this, and goes away in a later version.</li>
+  <li>Claude Code&#x27;s Prometheus tools read the cluster&#x27;s Prometheus when no target is given, the same one a widget reads.</li>
+</ul>
+<h2>Google Cloud in the terminal (preview)</h2>
+<ul>
+  <li>Terminal tabs can use <code>gcloud</code> as a connection&#x27;s service account, and Touch ID is asked once per launch.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+  <li>The <strong>Security</strong> settings tab no longer freezes the app.</li>
+  <li>A JSON answer from an HTTP API or OpenSearch connection comes back whole.</li>
+</ul>
+<p class="more"><a href="https://krust.io/docs/changelog/">Full release notes</a></p>
+</body></html>
+            ]]></description>
+            <enclosure url="https://github.com/vanchonlee/homebrew-tap/releases/download/v2.1.0/krust-2.1.0.dmg"
+                       type="application/octet-stream"
+                       sparkle:edSignature="IhRARgqP0d97SlL+g7lwt/YXdb/pdA+Yj453p54PK5nP6i4ZnpbILJucCdR4d1bzQ+Zp1sAgzfgariV+iLd+BQ=="
+                       length="63109292" />
+        </item>
     </channel>
 </rss>
