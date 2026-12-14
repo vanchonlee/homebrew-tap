@@ -2175,5 +2175,47 @@ a { color: LinkText; }
                        sparkle:edSignature="IhRARgqP0d97SlL+g7lwt/YXdb/pdA+Yj453p54PK5nP6i4ZnpbILJucCdR4d1bzQ+Zp1sAgzfgariV+iLd+BQ=="
                        length="63109292" />
         </item>
+        <item>
+            <title>Version 2.1.1</title>
+            <pubDate>Mon, 14 Dec 2026 20:07:21 +0700</pubDate>
+            <sparkle:version>202612142000</sparkle:version>
+            <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>https://krust.io/docs/changelog/</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<style>
+:root { color-scheme: light dark; }
+body { font: -apple-system-body; margin: 0; padding: 4px 6px; }
+p { margin: 0 0 10px; }
+.note { padding: 8px 10px; border-radius: 6px; background: rgba(255, 196, 0, 0.16); }
+h2 { font: -apple-system-headline; margin: 14px 0 4px; }
+h2:first-of-type { margin-top: 4px; }
+ul { margin: 0 0 0 1.2em; padding: 0; }
+li { margin: 4px 0; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
+a { color: LinkText; }
+.more { margin-top: 14px; }
+</style>
+</head>
+<body>
+<h2>Widget Store</h2>
+<ul>
+  <li>The Widget Store now shows <strong>Krust Official</strong>, the Krust team&#x27;s library of ready-made widgets, with no folder to add: Krust fetches it from <code>widgets.krust.io</code> when the Store opens and on <strong>Check for Updates</strong>.</li>
+  <li>Krust uses the library only when its signature is the Krust team&#x27;s, and checks every file of a widget before it installs it.</li>
+  <li>A library folder you added still works; one named <code>krust-widgets</code> is shown in place of the official library.</li>
+</ul>
+<p class="more"><a href="https://krust.io/docs/changelog/">Full release notes</a></p>
+</body></html>
+            ]]></description>
+            <enclosure url="https://github.com/vanchonlee/homebrew-tap/releases/download/v2.1.1/krust-2.1.1.dmg"
+                       type="application/octet-stream"
+                       sparkle:edSignature="a8sfwK41XG6W6Qui6ogKdGn1uFgA6eRM4dhefvcGNJI2cOfsK7PWkXf+m/MFdF52TfQ8d4WJYLHfgMcQ8U0uBA=="
+                       length="63170200" />
+        </item>
     </channel>
 </rss>

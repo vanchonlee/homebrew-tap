@@ -1,6 +1,6 @@
 cask "krust" do
-  version "2.1.0"
-  sha256 "6aa78fa05b1dc89a4cc322bb1c34f9af8598879dcebcc8992bb457325aa095e3"
+  version "2.1.1"
+  sha256 "30016dd2d0b8abe7207ea626072e7056003c0a9c5af8a93c275a69c1268c1488"
 
   url "https://github.com/vanchonlee/homebrew-tap/releases/download/v#{version}/krust-#{version}.dmg"
   name "Krust"
