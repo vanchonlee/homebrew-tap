@@ -2217,5 +2217,58 @@ a { color: LinkText; }
                        sparkle:edSignature="a8sfwK41XG6W6Qui6ogKdGn1uFgA6eRM4dhefvcGNJI2cOfsK7PWkXf+m/MFdF52TfQ8d4WJYLHfgMcQ8U0uBA=="
                        length="63170200" />
         </item>
+        <item>
+            <title>Version 2.2.0</title>
+            <pubDate>Mon, 28 Dec 2026 18:59:01 +0700</pubDate>
+            <sparkle:version>202612281849</sparkle:version>
+            <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>https://krust.io/docs/changelog/</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<style>
+:root { color-scheme: light dark; }
+body { font: -apple-system-body; margin: 0; padding: 4px 6px; }
+p { margin: 0 0 10px; }
+.note { padding: 8px 10px; border-radius: 6px; background: rgba(255, 196, 0, 0.16); }
+h2 { font: -apple-system-headline; margin: 14px 0 4px; }
+h2:first-of-type { margin-top: 4px; }
+ul { margin: 0 0 0 1.2em; padding: 0; }
+li { margin: 4px 0; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
+a { color: LinkText; }
+.more { margin-top: 14px; }
+</style>
+</head>
+<body>
+<h2>Cloud SQL</h2>
+<ul>
+  <li>A Postgres or MySQL connection can name a Cloud SQL instance, as <code>postgres://&lt;project&gt;:&lt;region&gt;:&lt;instance&gt;/&lt;database&gt;</code> or the same with <code>mysql://</code>.</li>
+  <li>Krust reaches the instance as the service account of your Google Cloud connection, with no authorized network to add and no CA certificate or TLS setting to choose.</li>
+  <li>Leave the username and the password empty to sign in as that service account, with IAM database authentication.</li>
+</ul>
+<h2>Containers of a running pod (Kubernetes 1.38)</h2>
+<ul>
+  <li>Krust reads a pod whose containers were added or removed as <code>kubectl</code> does: a removed container is left out of the ready count and the pod&#x27;s status, and is listed under <strong>Removed Containers</strong>.</li>
+  <li>On a cluster with the <code>DynamicContainers</code> feature on, the pod inspector adds a container with <strong>Add Container…</strong> and removes one with <strong>Remove from Pod…</strong>; where a pod cannot be changed, Krust says why.</li>
+  <li>When Claude Code asks to change a pod&#x27;s containers, Krust&#x27;s question names each container it would add, change or remove.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+  <li>Clicking a pod on Overview filters Pods by that pod, not by the one clicked before.</li>
+  <li>A pod clicked on Overview right after the search&#x27;s clear button is kept as the search, and the other split pane keeps its filter.</li>
+</ul>
+<p class="more"><a href="https://krust.io/docs/changelog/">Full release notes</a></p>
+</body></html>
+            ]]></description>
+            <enclosure url="https://github.com/vanchonlee/homebrew-tap/releases/download/v2.2.0/krust-2.2.0.dmg"
+                       type="application/octet-stream"
+                       sparkle:edSignature="U5gpO/xrmx+o5vo1PtCknQSQ6XkNRdxZovD5YoroDsBU6MFq/BKbc8dAPJH8R4WrPaK8WmuFlHB7OXvPFrE3CA=="
+                       length="64076677" />
+        </item>
     </channel>
 </rss>
